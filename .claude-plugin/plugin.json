@@ -1,0 +1,15 @@
+{
+  "name": "hepaistos",
+  "version": "0.1.0",
+  "description": "Hepaistos - Claude Code plugin",
+  "author": {
+    "name": "varde80",
+    "url": "https://github.com/varde80"
+  },
+  "repository": "https://github.com/varde80/hepaistos",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin"
+  ]
+}
